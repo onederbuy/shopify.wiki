@@ -1,8 +1,4 @@
-- [a](http://www.baidu.com)
-- [ssss](https://raw.githubusercontent.com/wiki/onederbuy/shopify/Home.md)
-- c
-# HHEADER1
-* SDLKFJ
-* SDFLKJ
-## HEADER2
-### HEADER3
+# shopify menu
+* [Home](https://github.com/beiweiqiang/shopify/wiki/Home)
+* [Theme](https://github.com/beiweiqiang/shopify/wiki/Home)
+  - [目录结构](https://github.com/beiweiqiang/shopify/wiki/project-structure)

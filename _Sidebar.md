@@ -1,4 +1,4 @@
 # shopify menu
-* [Home](/Home)
-* [Theme](/Home)
-  - [目录结构](/project-structure)
+* [Home](https://github.com/onederbuy/shopify/wiki/Home)
+* [Theme](https://github.com/onederbuy/shopify/wiki/Home)
+  - [目录结构](https://github.com/onederbuy/shopify/wiki/project-structure)
